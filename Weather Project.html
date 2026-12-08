@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Project</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+
+<body>
+
+    <header class="mainCard">
+        <h1 class="siteTitle">Global weather</h1>
+        <div class="searchBar">
+        <form id="search">
+        <input type="text" id="city" placeholder="Type your location">
+        <button type="submit" id="search-button">Search</button>
+        </form>
+        </div>
+      
+    </header>
+
+
+    <section class="CurrentWeather">
+      <div class="ThisDay">
+        <h2 id="location"></h2>
+        <p id="date"></p>
+        <div id="ThisDayIcon"></div>
+        <p id="ThisDayTemp">°C</p>
+        <p id="ThisDayDescription"></p>
+        <p id="ThisDayFeelsLike">Feels like °C</p>
+      </div>
+
+      <div class="ThisDayDetails">
+        <div class="detail-box">
+          <p class="detail-label">Humidity</p>
+          <p id="humidity"></p>
+        </div>
+        <div class="detail-box">
+          <p class="detail-label">Rain chance</p>
+          <p id="rain-chance"></p>
+        </div>
+        <div class="detail-box">
+          <p class="detail-label">Wind speed</p>
+          <p id="wind-speed"></p>
+        </div>
+        <div class="detail-box">
+          <p class="detail-label">UV Degree</p>
+          <p id="uv-degree"></p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section>
+        <h2 class="forecastH">All Week Reports</h2>
+        <div class="forecast">
+
+        <div class="day-card" id="ThisDay">
+        <h2 class="day-name">Today</h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+
+        <div class="day-card" id="day-2">
+        <h2 class="day-name">Tomorrow</h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+
+        <div class="day-card" id="day-3">
+        <h2 class="day-name"></h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+
+        <div class="day-card" id="day-4">
+        <h2 class="day-name"></h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+
+        <div class="day-card" id="day-5">
+        <h2 class="day-name"></h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+
+        <div class="day-card" id="day-6">
+        <h2 class="day-name"></h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+
+        <div class="day-card" id="day-7">
+        <h2 class="day-name"></h2>
+        <div class="day-icon"></div>
+        <p class="day-max">Max:</p>
+        <p class="day-min">Min:</p>
+        <p class="day-desc"></p>
+        </div>
+        </div>
+
+    </section>
+
+
+ 
+    <script src="Java script/Script.js"></script>
+</body>
+</html>
